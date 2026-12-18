@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8f5ed">
+<meta name="description" content="VISTAAR By Shahid Sir — thoughtfully designed digital study resources, notes, formula sheets and question banks.">
+<title>VISTAAR By Shahid Sir | Digital Study Store</title>
+<style>
+:root{
+  --paper:#faf7ef;--paper2:#f3eddf;--ink:#10233d;--muted:#667085;
+  --gold:#d7a51e;--gold2:#f0c84b;--red:#991b1b;--green:#174b3b;
+  --line:rgba(30,45,60,.105);--card:rgba(255,255,255,.88);
+  --shadow:0 14px 38px rgba(30,35,45,.09);--radius:22px;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background-color:var(--paper);
+ background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+ background-size:42px 42px;background-position:center top}
+a{color:inherit;text-decoration:none}button,input{font:inherit}
+.topline{height:5px;background:linear-gradient(90deg,var(--red),var(--gold),var(--ink))}
+.wrap{width:min(1160px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(250,247,239,.9);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{min-height:86px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand img{width:178px;max-height:68px;object-fit:contain;object-position:left center}
+.brand-copy{display:none}
+.navlinks{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:700;color:#35445a}
+.navlinks a{padding:10px 0;position:relative}.navlinks a:after{content:"";position:absolute;bottom:3px;left:0;width:0;height:2px;background:var(--gold);transition:.25s}.navlinks a:hover:after{width:100%}
+.actions{display:flex;gap:9px;align-items:center}
+.iconbtn,.menu-btn{width:42px;height:42px;border:1px solid var(--line);background:#fff9;border-radius:50%;cursor:pointer;color:var(--ink);display:grid;place-items:center;transition:.2s}
+.iconbtn:hover,.menu-btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.menu-btn{display:none;border-radius:13px;font-size:20px}
+.hero{padding:48px 0 34px}
+.hero-panel{position:relative;overflow:hidden;border:1px solid rgba(194,151,38,.28);border-radius:30px;background:linear-gradient(125deg,rgba(255,255,255,.92),rgba(246,237,214,.92));box-shadow:var(--shadow);padding:clamp(25px,5vw,58px);display:grid;grid-template-columns:1.08fr .92fr;gap:28px;align-items:center}
+.hero-panel:before{content:"";position:absolute;width:340px;height:340px;border:1px solid rgba(215,165,30,.22);border-radius:50%;right:-95px;top:-170px;box-shadow:0 0 0 24px rgba(215,165,30,.04),0 0 0 48px rgba(215,165,30,.035)}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#916b0c;font-size:11px;letter-spacing:.17em;font-weight:850;text-transform:uppercase}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(215,165,30,.13)}
+h1{font-size:clamp(37px,5.3vw,68px);line-height:1.02;letter-spacing:-.055em;margin:19px 0 16px;color:#101f35}
+h1 span{color:#b88712}
+.lead{font-size:clamp(15px,1.7vw,18px);line-height:1.75;color:#5d6673;max-width:570px;margin:0 0 25px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.btn{border:0;border-radius:14px;padding:14px 20px;font-weight:800;cursor:pointer;transition:.22s;display:inline-flex;align-items:center;justify-content:center;gap:9px}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 22px rgba(16,35,61,.13)}
+.primary{background:var(--ink);color:white}.secondary{background:#fff8;border:1px solid rgba(23,75,59,.35);color:var(--green)}
+.hero-art{position:relative;display:grid;place-items:center;min-height:280px}
+.logo-stage{width:min(100%,390px);aspect-ratio:1.25;display:grid;place-items:center;border-radius:28px;background:radial-gradient(ellipse,rgba(255,255,255,.95),rgba(238,226,197,.35));border:1px solid rgba(215,165,30,.22);padding:18px}
+.logo-stage img{width:100%;height:auto;object-fit:contain;filter:drop-shadow(0 12px 12px rgba(16,35,61,.12))}
+.float-note{position:absolute;bottom:8px;right:-4px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 15px;box-shadow:var(--shadow);font-size:12px;font-weight:800;color:var(--green)}
+.section{padding:35px 0}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}
+.kicker{font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:#a17a16;font-weight:900}
+h2{font-size:clamp(25px,3.5vw,36px);letter-spacing:-.04em;margin:7px 0 0}
+.section-head p{color:var(--muted);font-size:14px;margin:0;max-width:390px;line-height:1.6}
+.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.category{background:var(--card);border:1px solid var(--line);border-radius:19px;padding:20px;min-height:138px;box-shadow:0 6px 20px rgba(20,30,40,.035);transition:.22s}
+.category:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(215,165,30,.5)}
+.cat-icon{width:42px;height:42px;border-radius:13px;background:#f5edda;color:#98700c;display:grid;place-items:center;font-size:21px;margin-bottom:15px}
+.category strong{display:block;font-size:15px}.category small{display:block;color:var(--muted);margin-top:6px;font-size:12px}
+.feature-strip{margin:15px 0 25px;background:var(--green);color:#fff;border-radius:20px;padding:22px 25px;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.feature-strip strong{font-size:18px}.feature-strip span{font-size:13px;color:#dce9df}
+.feature-strip .btn{background:#f4d46c;color:#182b28;padding:11px 16px;white-space:nowrap}
+.products-empty{background:rgba(255,255,255,.75);border:1px dashed rgba(16,35,61,.22);border-radius:22px;padding:28px;text-align:center;color:var(--muted)}
+.products-empty b{display:block;color:var(--ink);margin-bottom:7px}
+footer{margin-top:35px;background:#10233d;color:#fff;padding:35px 0 22px}
+.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.footer-brand{font-weight:950;font-size:23px;letter-spacing:.06em}.footer-brand span{display:block;color:#e5bd48;font-size:11px;letter-spacing:.2em;margin-top:5px}
+footer p{color:#c6cfda;font-size:12px;line-height:1.7}
+.footer-bottom{border-top:1px solid #ffffff24;margin-top:24px;padding-top:17px;color:#aeb9c7;font-size:11px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.mobile-menu{display:none;padding:0 0 15px}.mobile-menu a{display:block;padding:12px 4px;border-top:1px solid var(--line);font-weight:700;font-size:14px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#10233d;color:#fff;padding:12px 17px;border-radius:12px;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:40}.toast.show{opacity:1;transform:translate(-50%,0)}
+.dark{--paper:#111a25;--paper2:#1b2836;--ink:#f4f1e8;--muted:#aeb8c4;--line:rgba(255,255,255,.09);--card:rgba(27,40,54,.92);background-color:var(--paper);color:var(--ink)}
+.dark header{background:rgba(17,26,37,.91)}.dark .hero-panel{background:linear-gradient(125deg,#1c2a38,#273343)}.dark h1{color:#f8f5ed}.dark .lead,.dark .section-head p{color:#bac4ce}.dark .iconbtn,.dark .menu-btn{background:#1b2836;color:#fff}.dark .logo-stage{background:radial-gradient(ellipse,#f8f5ed,#d9cba9)}.dark .category{background:var(--card)}.dark .category strong{color:#fff}.dark .products-empty{background:#1b2836}.dark .navlinks{color:#e7eaf0}
+@media(max-width:760px){
+ .wrap{width:min(100% - 26px,600px)}.nav{min-height:72px}.brand img{width:148px;max-height:58px}.navlinks{display:none}.menu-btn{display:grid}.hero{padding:22px 0 18px}.hero-panel{grid-template-columns:1fr;padding:27px 21px 22px;gap:15px;border-radius:23px}.hero-art{min-height:190px}.logo-stage{width:min(78%,310px);aspect-ratio:1.5;padding:10px}.float-note{right:2px;bottom:0}.lead{font-size:15px}.ctas .btn{width:100%}.section{padding:25px 0}.section-head{display:block}.section-head p{margin-top:9px}.category-grid{grid-template-columns:repeat(2,1fr);gap:10px}.category{padding:16px;min-height:125px}.feature-strip{align-items:flex-start;flex-direction:column;padding:20px}.feature-strip .btn{width:100%}
+ .mobile-menu.open{display:block}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#" aria-label="VISTAAR home"><img src="assets/vistaar-logo.png" alt="VISTAAR By Shahid Sir logo"></a>
+  <nav class="navlinks" aria-label="Main navigation">
+   <a href="#home">Home</a><a href="#categories">Categories</a><a href="#products">Products</a><a href="#about">About</a>
+  </nav>
+  <div class="actions">
+   <button class="iconbtn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme">☾</button>
+   <button class="iconbtn" id="searchBtn" aria-label="Search" title="Search">⌕</button>
+   <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+  </div>
+ </div>
+ <div class="wrap mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a><a href="#categories">Categories</a><a href="#products">Products</a><a href="#about">About VISTAAR</a>
+ </div>
+</header>
+
+<main>
+<section class="hero wrap" id="home">
+ <div class="hero-panel">
+  <div>
+   <div class="eyebrow"><i class="dot"></i> DIGITAL STUDY STORE</div>
+   <h1>Learn Better.<br><span>Prepare Smarter.</span></h1>
+   <p class="lead">Explore thoughtfully designed notes, formula sheets, question banks and revision resources — made to make learning clearer and exam preparation easier.</p>
+   <div class="ctas">
+    <a class="btn primary" href="#categories">Explore Resources <span>↗</span></a>
+    <a class="btn secondary" href="#products">Browse Products <span>→</span></a>
+   </div>
+  </div>
+  <div class="hero-art">
+   <div class="logo-stage"><img src="assets/vistaar-logo.png" alt="VISTAAR By Shahid Sir"></div>
+   <div class="float-note">✦ Curated learning resources</div>
+  </div>
+ </div>
+</section>
+
+<section class="section wrap" id="categories">
+ <div class="section-head">
+  <div><div class="kicker">Find what you need</div><h2>Explore Categories</h2></div>
+  <p>Choose a resource type and discover study materials designed for focused preparation.</p>
+ </div>
+ <div class="category-grid">
+  <a class="category" href="#products"><div class="cat-icon">▤</div><strong>Detailed Notes</strong><small>Chapter-wise learning material</small></a>
+  <a class="category" href="#products"><div class="cat-icon">ƒ</div><strong>Formula Sheets</strong><small>Quick revision and key results</small></a>
+  <a class="category" href="#products"><div class="cat-icon">✎</div><strong>Question Banks</strong><small>Exam-oriented practice</small></a>
+  <a class="category" href="#products"><div class="cat-icon">▧</div><strong>Worksheets</strong><small>Practice and self-assessment</small></a>
+ </div>
+</section>
+
+<section class="wrap">
+ <div class="feature-strip">
+  <div><strong>Start with the right study resource.</strong><br><span>Explore class-wise and subject-wise material in one place.</span></div>
+  <a class="btn" href="#products">View resources ↗</a>
+ </div>
+</section>
+
+<section class="section wrap" id="products">
+ <div class="section-head">
+  <div><div class="kicker">The VISTAAR collection</div><h2>Featured Products</h2></div>
+  <p>New releases and carefully prepared digital study resources will appear here.</p>
+ </div>
+ <div class="products-empty">
+  <b>Our first collection is being prepared.</b>
+  Product covers, sample previews and verified prices will be added here before launch.
+ </div>
+</section>
+
+<section class="section wrap" id="about">
+ <div class="section-head">
+  <div><div class="kicker">Our identity</div><h2>About VISTAAR</h2></div>
+  <p>VISTAAR is an independent digital study-resource brand by Shahid Sir, focused on clear, useful and thoughtfully structured learning materials.</p>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="footer-row">
+   <div class="footer-brand">VISTAAR<span>BY SHAHID SIR</span></div>
+   <p>Notes · Formula Sheets · Question Banks · Worksheets<br>Independent digital educational resources.</p>
+  </div>
+  <div class="footer-bottom"><span>© <span id="year"></span> VISTAAR By Shahid Sir. All rights reserved.</span><span>Learn Better. Prepare Smarter.</span></div>
+ </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s);
+$('#year').textContent=new Date().getFullYear();
+$('#themeBtn').addEventListener('click',()=>{document.body.classList.toggle('dark');$('#themeBtn').textContent=document.body.classList.contains('dark')?'☀':'☾';});
+$('#menuBtn').addEventListener('click',()=>$('#mobileMenu').classList.toggle('open'));
+document.querySelectorAll('#mobileMenu a').forEach(a=>a.addEventListener('click',()=>$('#mobileMenu').classList.remove('open')));
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2200)}
+$('#searchBtn').addEventListener('click',()=>toast('Product search will be enabled in Phase 2.'));
+</script>
+</body>
+</html>
