@@ -1,35 +1,39 @@
-VISTAAR By Shahid Sir — Phase 1 Starter
+VISTAAR By Shahid Sir — Header & Menu Design
+
+This ZIP updates only the header and slide-out navigation menu on the Phase 1 starter website. The existing Phase 1 home-page sections are preserved.
+
+HEADER (inspired by supplied reference)
+- Left hamburger menu button
+- Search button that opens a search bar
+- VISTAAR By Shahid Sir logo centered
+- Shopping bag / cart icon with item-count badge
+
+MENU DRAWER (only requested entries)
+- Search notes field
+- Classes: Class 8, Class 9, Class 10
+- Own Branding Book
+- WhatsApp Help
+- About Us
+- Contact
+- FAQ
+
+INTERACTIONS
+- Open / close menu drawer
+- Close menu using backdrop or Escape key
+- Search field filters the visible menu items
+- Header search opens the menu with the query applied
+- Cart button has a temporary empty-state notice
+- Placeholder pages are intentionally not built yet; next phases will connect them.
 
 FILES
-- index.html: responsive landing page and design foundation
-- assets/vistaar-logo.png: your supplied VISTAAR logo
+- index.html
+- assets/vistaar-logo.png (the logo supplied by you)
 
 PREVIEW
-Open index.html in a browser.
+Open index.html in a browser. Keep the assets folder beside index.html.
 
 DEPLOY
-1. Create a GitHub repository named vistaar-website.
-2. Upload index.html and the assets folder (keep the folder structure).
-3. Connect the repository to Cloudflare Pages.
-4. Build command: leave blank.
-5. Output directory: / (root).
+Upload index.html and the assets folder to the same GitHub repository / Cloudflare Pages project used for the previous Phase 1 starter. Keep folder structure unchanged.
 
-PHASE 1 INCLUDED
-- Cream grid background inspired by your reference
-- VISTAAR logo and branding
-- Mobile-first responsive navigation
-- Hero section
-- Resource category cards
-- Featured products placeholder
-- About section and footer
-- Dark mode toggle
-- Mobile menu interaction
-
-NOT YET CONNECTED
-- Real product catalogue / admin panel
-- PDF preview and secure delivery
-- Payment checkout
-- Customer accounts / order history
-- Contact details and legal policies
-
-Add real products, prices, previews and contact details only after confirming them.
+SCOPE NOTE
+This update is deliberately limited to the header and menu. No product cards, product pages, payment system, WhatsApp number, or new content pages have been added.
